@@ -1,0 +1,68 @@
+#art{
+    display:table;
+    background-color:black;
+    border:1px solid black;
+    border-spacing:1px
+}
+
+.row{
+    display:table-row;
+}
+
+.pixels{
+    display:table-cell;
+    width:40px;
+    height:40px;
+    background-color:white;
+    border:1px  black;
+
+
+}
+
+.color-cell{
+    display:inline-block;
+    height:40px;
+    width:40px;
+    border:1px solid black 
+}
+
+.red{
+    background-color:red
+}
+
+.blue{
+    background-color:blue
+}
+
+.purple{
+    background-color:purple
+}
+
+.gray{
+    background-color:gray
+}
+
+.pink{
+    background-color:pink
+}
+
+.yellow{
+    background-color:yellow
+}
+
+.green{
+    background-color:green
+}
+
+.brown{
+    background-color:brown
+}
+
+.black{
+    background-color:black
+}
+
+.orange{
+    background-color:orange
+}
+
